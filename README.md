@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:0b2a14&height=150&text=KARTHIK%20POLASI&fontColor=00FF41&fontSize=44&fontAlignY=45&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20ETL%20%7C%20MACHINE%20LEARNING&descSize=15&descAlignY=72&descColor=00E5FF" alt="Karthik Polasi - Data Analyst | Python | SQL | ETL | Machine Learning" width="100%" />
 
@@ -66,23 +66,12 @@ I turn raw business data into decisions. That means building ETL pipelines, clea
 [![Repo](https://img.shields.io/badge/REPO-OPEN-00FF41?style=flat-square&labelColor=050505)](https://github.com/karthikpolasi1818-cmyk/Sales-Analytics-Dashboard)
 
 </td>
-<td width="50%" valign="top">
 
-**`[02]` ATLAS Ω: AI Business Process Intelligence**
-
-`Python` `SQL` `PostgreSQL` `PM4Py` `Streamlit` `Plotly`
-
-- Process mining on event logs to discover workflows and find bottlenecks, delays and rework
-- Dashboards to compare root causes and simulate workflow improvements
-
-[![Repo](https://img.shields.io/badge/REPO-OPEN-00FF41?style=flat-square&labelColor=050505)](https://github.com/karthikpolasi1818-cmyk/ATLAS_REPO)
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**`[03]` Nexus Analytics Studio**
+**`[02]` Nexus Analytics Studio**
 
 `Python` `Pandas` `FastAPI` `Next.js` `TypeScript`
 
@@ -94,7 +83,7 @@ I turn raw business data into decisions. That means building ETL pipelines, clea
 </td>
 <td width="50%" valign="top">
 
-**`[04]` EROI: Enterprise Revenue & Operations Intelligence**
+**`[03]` EROI: Enterprise Revenue & Operations Intelligence**
 
 `Python` `Pandas` `SQL` `PostgreSQL` `Streamlit` `Power BI`
 
@@ -108,7 +97,7 @@ I turn raw business data into decisions. That means building ETL pipelines, clea
 <tr>
 <td colspan="2" valign="top">
 
-**`[05]` NEXUS AI: Enterprise Intelligence Platform**
+**`[04]` NEXUS AI: Enterprise Intelligence Platform**
 
 `Python` `Pandas` `Scikit-learn` `Streamlit` `Plotly`
 
