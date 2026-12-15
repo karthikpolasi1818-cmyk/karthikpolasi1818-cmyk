@@ -1,144 +1,139 @@
+﻿ <div align="center">
 
-<div align="center">
+# Karthik Polasi
 
-# POLASI KARTHIK
+### Data Analyst | Python | SQL | Power BI | PostgreSQL | ETL
 
-### Data Analyst | Frontend Developer | Python | SQL | React.js | Next.js
+Turning raw data into meaningful insights through analytics, automation and business intelligence.
 
-Building intelligent analytics platforms and modern, user-focused web applications.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karthikpolasi1818-cmyk)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthik-polasi-70b40a333/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karthikpolasi1818@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/karthikpolasi1818-cmyk)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/karthik-polasi-70b40a333/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail)](mailto:karthikpolasi1818@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a developer interested in building data-driven solutions, intelligent analytics platforms, and responsive web applications.
+I'm a Data Analyst interested in transforming raw datasets into actionable business insights through Python, SQL and data visualization.
 
-My work combines **Data Analytics, Frontend Development, and AI-powered applications**, with an emphasis on transforming complex requirements into practical software solutions.
+I have practical experience with data extraction, data cleaning, validation, exploratory data analysis, ETL workflows and KPI reporting.
 
-- Developing data analytics and business intelligence applications.
-- Building responsive web interfaces using React.js and Next.js.
-- Working with Python, SQL, ETL workflows, and data processing.
-- Designing interactive dashboards and data visualization experiences.
-- Exploring machine learning, predictive analytics, and AI automation.
-- Developing reusable components and structured web applications.
+My focus is on developing reliable analytics workflows and interactive dashboards that support data-driven decision-making.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-| Category | Technologies |
+| Category | Skills and Tools |
 |---|---|
-| Programming Languages | Python, SQL, JavaScript (ES6+), TypeScript |
-| Frontend Development | HTML5, CSS3, React.js, Next.js |
-| UI Development | Responsive Design, Flexbox, CSS Grid, DOM Manipulation |
-| Data Analytics | Pandas, NumPy, EDA, Data Cleaning, Data Validation |
-| Data Engineering | ETL, Data Extraction, Data Processing, Web Scraping |
+| Programming | Python, SQL |
+| Data Analysis | Pandas, NumPy, Exploratory Data Analysis |
+| Data Engineering | ETL, Data Cleaning, Data Validation |
 | Databases | PostgreSQL, SQLAlchemy |
-| Data Visualization | Power BI, Streamlit, Excel, Interactive Charts |
-| Machine Learning | Scikit-learn, Feature Engineering, Predictive Analytics |
-| Tools & Platforms | Git, GitHub, VS Code, Jupyter Notebook, npm, Vercel |
+| Business Intelligence | Power BI, KPI Reporting, Excel |
+| Visualization | Streamlit |
+| Machine Learning | Scikit-learn, Feature Engineering, Anomaly Detection, Predictive Analytics |
+| Data Extraction | Requests, Beautiful Soup, Web Scraping, APIs |
+| Tools | Git, GitHub, VS Code, Jupyter Notebook |
 
-## 🚀 Featured Projects
+## Professional Experience
+
+### Data Analyst Intern — Venture Launcher
+
+*June 2026 – August 2026 | Remote*
+
+- Developed Python workflows for data extraction, scraping and processing.
+- Cleaned and validated datasets using Python and SQL.
+- Performed data-quality checks and exploratory data analysis.
+- Worked on KPI reporting and Power BI dashboards.
+- Supported data collection and enrichment workflows.
+
+## Featured Projects
 
 ### 1. NEXUS Analytics Studio
-**Business Intelligence & Analytics Platform**
 
-*Python | Streamlit | Data Analytics | Data Visualization*
+**Multi-Domain Business Analytics Platform**
 
-- Developed an interactive analytics platform for exploring structured datasets.
-- Implemented data profiling, cleaning, and quality assessment.
-- Designed KPI analysis and business intelligence workflows.
-- Organized analytics capabilities across Sales, Marketing, Finance, HR, Operations, and other business domains.
-- Built interactive visualizations to communicate business insights.
+An analytics platform designed to transform business datasets into structured insights and interactive visualizations.
 
-### 2. NEXUS AI — Enterprise Intelligence Platform
-**Autonomous Analytics & Predictive Intelligence**
+- Multi-domain business data analysis.
+- Data validation and quality assessment.
+- KPI analysis and interactive dashboards.
+- Cross-file data analysis and reporting.
 
-*Python | Pandas | Streamlit | Machine Learning*
+**Technologies:** Python, Streamlit, Pandas, Data Visualization.
 
-- Developed an analytics application for automated dataset investigation.
-- Implemented missing-value and duplicate detection.
-- Built KPI analysis, correlation analysis, and anomaly detection workflows.
-- Integrated predictive analytics and business performance insights.
-- Designed an interactive interface for data exploration and reporting.
+[Repository](https://github.com/karthikpolasi1818-cmyk/nexus-analytics-studio) · [Live Application](https://nexus-analytics-studio.vercel.app/)
 
-### 3. MarketMind AI
-**Financial Intelligence & Market Analytics Dashboard**
+### 2. EROI — Enterprise Revenue & Operations Intelligence
 
-*React.js | TypeScript | Next.js | Python | FastAPI*
+**Enterprise Business Intelligence Platform**
 
-- Developing a financial intelligence platform focused on Indian NSE/BSE and global markets.
-- Designing dashboard interfaces for market information and stock watchlists.
-- Building structured frontend components for financial data presentation.
-- Exploring AI-assisted financial analysis and market intelligence.
+A business analytics platform for analyzing revenue, operational performance and business KPIs.
 
-### 4. NEXUS Analytics Studio — Website
-**Frontend Web Application**
+- Automated data ingestion and quality assessment.
+- KPI intelligence and business analytics.
+- PostgreSQL-based data warehousing.
+- Multi-file business comparison.
 
-*Next.js | React.js | TypeScript | HTML5 | CSS3*
+**Technologies:** Python, PostgreSQL, SQL, Data Analytics.
 
-- Developed a modern frontend website for an analytics platform.
-- Organized reusable UI components and application layouts.
-- Designed business-focused interfaces for multiple analytics categories.
-- Structured the application using Next.js and TypeScript.
+[Repository](https://github.com/karthikpolasi1818-cmyk/EROI-Enterprise-Intelligence-Platform) · [Live Application](https://eroi-enterprise-intelligence-platfo.vercel.app/)
 
-### 5. End-to-End Sales Analytics Platform
-**Data Engineering & Business Intelligence**
+### 3. Sales Analytics Dashboard
 
-*Python | SQL | PostgreSQL | Power BI*
+**End-to-End Sales Analytics**
 
-- Working with structured sales data and SQL-based analysis.
-- Building data preparation and transformation workflows.
-- Exploring revenue, profit, and business performance KPIs.
-- Designing reporting and visualization workflows.
+A sales analytics project built to transform business data into meaningful performance insights.
 
-## 💼 Professional Experience
+- Sales data processing and analysis.
+- SQL-based KPI calculations.
+- Business performance reporting.
+- Interactive Power BI visualization.
 
-**Data Analyst Intern — Venture Launcher**
+**Technologies:** Python, SQL, PostgreSQL, Power BI.
 
-*June 2026 – August 2026*
+[View Repository](https://github.com/karthikpolasi1818-cmyk/Sales-Analytics-Dashboard)
 
-- Worked on data collection, extraction, and enrichment workflows.
-- Performed data cleaning, validation, and quality verification.
-- Used Python, SQL, and Excel for structured data processing.
-- Worked on web scraping and large-scale dataset preparation.
-- Collected and verified business information from official websites and public sources.
-- Supported structured reporting and documentation activities.
+### 4. NEXUS AI — Analytics
 
-## 📜 Certifications
+**Data Quality and Predictive Analytics**
+
+An analytics project focused on extracting insights from business datasets.
+
+- Data validation and KPI reporting.
+- Anomaly detection.
+- Predictive analytics workflows.
+
+**Technologies:** Python, Pandas, Scikit-learn, SQL.
+
+[View Repository](https://github.com/karthikpolasi1818-cmyk/nexus-ai)
+
+### 5. Startup Lead Finder
+
+**Automated Data Extraction and Enrichment**
+
+A Python-based project for extracting and processing publicly available startup information.
+
+- Automated data extraction.
+- Data validation and processing.
+- Structured lead data preparation.
+
+**Technologies:** Python, Beautiful Soup, Automation.
+
+[View Repository](https://github.com/karthikpolasi1818-cmyk/StartupScraper)
+
+## Certifications
 
 - Generative AI — Infosys
 - IoT-Network Specialist — Reliance Foundation
 - JavaScript for Beginners — Udemy
 
-## 🎯 Areas of Interest
-
-- Data Analytics & Business Intelligence
-- Frontend & Web Application Development
-- Data Engineering & ETL Pipelines
-- Machine Learning & Predictive Analytics
-- AI-Powered Applications
-- UI Engineering & Dashboard Development
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-![GitHub Contribution Snake](https://raw.githubusercontent.com/karthikpolasi1818-cmyk/karthikpolasi1818-cmyk/output/github-contribution-grid-snake.svg)
-
-</div>
-
 ---
 
 <div align="center">
 
-### Turning Data into Insights. Turning Ideas into Applications.
-
-**Data Analytics • Frontend Engineering • Intelligent Applications**
+**Data Analysis | Business Intelligence | Data-Driven Decision Making**
 
 [GitHub](https://github.com/karthikpolasi1818-cmyk) · [LinkedIn](https://www.linkedin.com/in/karthik-polasi-70b40a333/) · [Email](mailto:karthikpolasi1818@gmail.com)
 
