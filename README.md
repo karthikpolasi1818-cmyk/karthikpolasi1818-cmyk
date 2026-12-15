@@ -1,88 +1,117 @@
 ﻿<div align="center">
 
-# KARTHIK POLASI
-
-### AI Systems Engineer | Data Pipelines • Applied ML • Intelligent Backends
-
-Python • SQL • PostgreSQL • Scikit-Learn • Process Mining • Streamlit
-
-[GitHub](https://github.com/karthikpolasi1818-cmyk) •
-[LinkedIn](https://linkedin.com/in/karthik-polasi-70b40a333/) •
-[Email](mailto:karthikpolasi1818@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00FF41&center=true&vCenter=true&width=640&lines=%3E+SYSTEM+INITIALIZED...;%3E+Data+Analyst;%3E+Python+%7C+SQL+%7C+PostgreSQL;%3E+ETL+Pipelines+%26+KPI+Dashboards" alt="Data Analyst | Python | SQL | PostgreSQL | ETL Pipelines | KPI Dashboards" />
 
 </div>
 
----
+```text
+┌──────────────────────────────────────────────────────────┐
+│  SYSTEM INITIALIZED                                      │
+│  USER ........ KARTHIK POLASI                            │
+│  ROLE ........ DATA ANALYST                              │
+│  STACK ....... PYTHON | SQL | POSTGRESQL | POWER BI      │
+│  STATUS ...... BUILDING DATA-DRIVEN SYSTEMS              │
+└──────────────────────────────────────────────────────────┘
+```
 
-## Overview
+### `> whoami`
 
-Engineer focused on building **data-intensive AI systems, automated ETL pipelines, and applied machine learning platforms**. Experienced in designing end-to-end workflows—from multi-source data extraction and PostgreSQL data modeling to anomaly detection, process mining, and interactive analytical applications.
+**Data Analyst | Python | SQL | ETL | Machine Learning**
 
----
+I build ETL pipelines, validate and clean raw data, and turn it into KPI reports and dashboards. Currently a Data Analyst Intern at Venture Launcher, automating data extraction and processing workflows in Python and SQL.
 
-## Core Engineering Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Languages** | Python, SQL |
-| **Data & Persistence** | PostgreSQL, SQLAlchemy, Pandas |
-| **Applied ML & Mining** | Scikit-Learn, Feature Engineering, Anomaly Detection, Predictive Modeling, PM4Py |
-| **Extraction & Automation** | REST API Extraction, BeautifulSoup, Requests, Automated ETL & Validation Workflows |
-| **Interfaces & BI** | Streamlit, Plotly, Power BI |
-| **Tooling & Environment** | Git, GitHub, VS Code, Jupyter |
-
----
-
-## Featured Systems
-
-### 01. [ATLAS Ω — AI Business Process Intelligence](https://github.com/karthikpolasi1818-cmyk/atlas-omega-process-intelligence)
-`Python` `PostgreSQL` `SQL` `PM4Py` `Streamlit` `Plotly`
-* **System:** Event-log process mining and workflow simulation platform.
-* **Engineering:** Reconstructs operational workflows from raw event logs using `PM4Py` and PostgreSQL to detect bottlenecks, cycle-time delays, and rework loops, paired with interactive root-cause simulation dashboards.
-
-### 02. [End-to-End Sales Analytics & ETL Platform](https://github.com/karthikpolasi1818-cmyk/end-to-end-sales-analytics-etl)
-`Python` `PostgreSQL` `SQLAlchemy` `SQL` `Power BI`
-* **System:** High-volume transactional ingestion and KPI modeling pipeline.
-* **Engineering:** Built automated Python and SQLAlchemy ETL workflows processing **1M+ records** into normalized PostgreSQL schemas, serving optimized analytical views to executive Power BI dashboards.
-
-### 03. [NEXUS AI — Enterprise Intelligence & Anomaly Detection Platform](https://github.com/karthikpolasi1818-cmyk/nexus-ai-enterprise-intelligence)
-`Python` `Scikit-Learn` `Pandas` `SQL` `Streamlit` `Power BI`
-* **System:** Automated data validation, anomaly detection, and predictive analytics engine.
-* **Engineering:** Combines schema/quality checks, Scikit-Learn predictive and anomaly-detection models, and interactive Streamlit workflows to surface operational risks from raw business datasets.
-
-### 04. [EROI — Enterprise Revenue & Operations Intelligence](https://github.com/karthikpolasi1818-cmyk/eroi-revenue-operations-intelligence)
-`Python` `Pandas` `SQL` `Streamlit` `Power BI`
-* **System:** Automated financial and operational KPI processing platform.
-* **Engineering:** Transforms raw transactional records into structured revenue, margin, profit, and order-volume telemetry across automated Python/SQL pipelines and interactive BI interfaces.
-
-### 05. [Nexus Analytics Studio](https://github.com/karthikpolasi1818-cmyk/nexus-analytics-studio)
-`Python` `Pandas` `Scikit-Learn` `SQL` `Streamlit`
-* **System:** Self-service exploratory data analysis and automated profiling workspace.
-* **Engineering:** Streamlines dataset ingestion, automated EDA, statistical validation, and baseline predictive modeling inside a unified Streamlit interface.
+<img src="https://img.shields.io/badge/Python-050505?style=flat-square&logo=python&logoColor=00FF41" alt="Python" /> <img src="https://img.shields.io/badge/PostgreSQL-050505?style=flat-square&logo=postgresql&logoColor=00FF41" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Pandas-050505?style=flat-square&logo=pandas&logoColor=00FF41" alt="Pandas" /> <img src="https://img.shields.io/badge/Scikit--learn-050505?style=flat-square&logo=scikitlearn&logoColor=00FF41" alt="Scikit-learn" /> <img src="https://img.shields.io/badge/Power_BI-050505?style=flat-square&logo=powerbi&logoColor=00FF41" alt="Power BI" /> <img src="https://img.shields.io/badge/Streamlit-050505?style=flat-square&logo=streamlit&logoColor=00FF41" alt="Streamlit" /> <img src="https://img.shields.io/badge/Git-050505?style=flat-square&logo=git&logoColor=00FF41" alt="Git" />
 
 ---
 
-## Experience
+### `> cat skills.conf`
 
-**Data Analyst Intern — Venture Launcher** *(Remote | Jun 2026 – Aug 2026)*
-* Built automated Python data-extraction and web-scraping pipelines to ingest and standardize multi-source datasets.
-* Implemented Python and SQL data-cleaning and validation checks to enforce data integrity prior to downstream modeling.
-* Conducted exploratory data analysis and engineered KPI reporting pipelines and Power BI dashboards.
-
----
-
-## Certifications
-
-* **Generative AI** — Infosys *(Jun 2025 – Jul 2025)*
-* **JavaScript for Beginners** — Udemy *(Sep 2025)*
+```text
+[ PROGRAMMING ]     Python | SQL
+[ DATABASES ]       PostgreSQL | SQLAlchemy
+[ DATA ANALYTICS ]  Pandas | EDA | Data Cleaning | Data Validation | ETL | KPI Reporting | Process Mining (PM4Py)
+[ MACHINE LEARNING ] Scikit-learn | Feature Engineering | Predictive Analytics | Anomaly Detection
+[ VISUALIZATION ]   Power BI | Streamlit | Plotly | Excel
+[ AUTOMATION ]      Web Scraping | Beautiful Soup | Requests | API-based Data Extraction
+[ TOOLS ]           Git | GitHub | VS Code | Jupyter
+```
 
 ---
 
-## GitHub Activity
+### `> ls ~/projects`
+
+```text
+[01] End-to-End Sales Analytics Platform
+     Stack ...... Python | PostgreSQL | SQL | SQLAlchemy | Power BI
+     Built ...... ETL pipelines (Python, SQLAlchemy, PostgreSQL) and SQL-based
+                  KPI dashboards in Power BI for sales performance analysis
+     Repo ....... https://github.com/karthikpolasi1818-cmyk/Sales-Analytics-Dashboard
+```
+
+```text
+[02] ATLAS Ω — AI Business Process Intelligence
+     Stack ...... Python | SQL | PostgreSQL | PM4Py | Streamlit | Plotly
+     Built ...... Process-mining platform that analyzes event logs to discover
+                  workflows and find bottlenecks, delays and rework; interactive
+                  dashboards to compare root causes and simulate improvements
+     Repo ....... https://github.com/karthikpolasi1818-cmyk/ATLAS_REPO
+```
+
+```text
+[03] Nexus Analytics Studio
+     Stack ...... Python | Pandas | FastAPI | Next.js | TypeScript
+     Built ...... Multi-domain analytics platform (12 domains): dataset profiling
+                  and quality analysis, dashboards, cross-file comparison,
+                  AI-assisted insights, executive reporting
+     Repo ....... https://github.com/karthikpolasi1818-cmyk/nexus-analytics-studio
+     Demo ....... https://nexus-analytics-studio.vercel.app
+```
+
+```text
+[04] EROI — Enterprise Revenue & Operations Intelligence Platform
+     Stack ...... Python | Pandas | SQL | PostgreSQL | Streamlit | Power BI
+     Built ...... Automated data ingestion, quality assessment, KPI analysis,
+                  PostgreSQL warehousing and multi-file business comparison
+     Repo ....... https://github.com/karthikpolasi1818-cmyk/EROI-Enterprise-Intelligence-Platform
+```
+
+```text
+[05] NEXUS AI — Enterprise Intelligence Platform
+     Stack ...... Python | Pandas | Scikit-learn | Streamlit | Plotly
+     Built ...... Dataset validation and profiling, anomaly and outlier detection,
+                  KPI analysis, and a what-if simulator for price, demand and cost
+     Repo ....... https://github.com/karthikpolasi1818-cmyk/nexus-ai
+```
+
+---
+
+### `> git log --stats`
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=karthikpolasi1818-cmyk&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
-<img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=karthikpolasi1818-cmyk&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&dates=8B949E&sideNums=C9D1D9&sideLabels=8B949E&currStreakNum=C9D1D9" alt="GitHub Streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=karthikpolasi1818-cmyk&show_icons=true&hide_border=true&bg_color=050505&title_color=00FF41&icon_color=00E5FF&text_color=c9d1d9" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karthikpolasi1818-cmyk&layout=compact&hide_border=true&bg_color=050505&title_color=00FF41&text_color=c9d1d9" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=karthikpolasi1818-cmyk&hide_border=true&background=050505&ring=00FF41&fire=00E5FF&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00E5FF&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=karthikpolasi1818-cmyk&bg_color=050505&color=00FF41&line=00FF41&point=00E5FF&area=true&hide_border=true" alt="Contribution graph" />
+
+<sub>Stats are generated by third-party services. If a card does not load, see the live numbers on the <a href="https://github.com/karthikpolasi1818-cmyk">GitHub profile</a>.</sub>
 
 </div>
+
+---
+
+### `> contact --open`
+
+```text
+GITHUB    https://github.com/karthikpolasi1818-cmyk
+LINKEDIN  https://linkedin.com/in/karthik-polasi-70b40a333/
+EMAIL     karthikpolasi1818@gmail.com
+```
+
+```text
+> Open to Data Analyst opportunities.
+> Thanks for stopping by. Let's build something data-driven.
+> _
+```
