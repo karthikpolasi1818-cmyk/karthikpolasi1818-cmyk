@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080F19"/>
+      <stop offset="100%" stop-color="#073B32"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#10B981" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+
+  <g opacity=".35" stroke="#34D399" stroke-width="3" fill="none">
+    <path d="M0 270L100 240L200 260L300 190L400 220L500 150L600 180L700 100L800 140L900 65L1000 95L1100 30L1200 55"/>
+  </g>
+
+  <g fill="#34D399" opacity=".12">
+    <rect x="880" y="210" width="30" height="70"/>
+    <rect x="930" y="175" width="30" height="105"/>
+    <rect x="980" y="190" width="30" height="90"/>
+    <rect x="1030" y="125" width="30" height="155"/>
+    <rect x="1080" y="95" width="30" height="185"/>
+    <rect x="1130" y="55" width="30" height="225"/>
+  </g>
+
+  <text x="600" y="100" text-anchor="middle" font-family="Arial,sans-serif" font-size="52" font-weight="bold" fill="#F8FAFC">KARTHIK POLASI</text>
+
+  <text x="600" y="145" text-anchor="middle" font-family="monospace" font-size="23" letter-spacing="3" fill="#34D399">DATA ANALYST | BUSINESS INTELLIGENCE</text>
+
+  <text x="600" y="188" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#CBD5E1">Transforming complex data into actionable business insights</text>
+
+  <text x="600" y="238" text-anchor="middle" font-family="monospace" font-size="17" fill="#6EE7B7">PYTHON / SQL / POSTGRESQL / POWER BI / ETL</text>
+
+  <rect x="450" y="267" width="300" height="3" rx="2" fill="#10B981"/>
+</svg>

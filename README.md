@@ -1,148 +1,315 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:0b2a14&height=150&text=KARTHIK%20POLASI&fontColor=00FF41&fontSize=44&fontAlignY=45&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20ETL%20%7C%20MACHINE%20LEARNING&descSize=15&descAlignY=72&descColor=00E5FF" alt="Karthik Polasi - Data Analyst | Python | SQL | ETL | Machine Learning" width="100%" />
+<img src="./assets/banner.svg" width="100%" alt="Karthik Polasi - Data Analyst"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00FF41&center=true&vCenter=true&width=620&height=40&lines=%24+initializing+workspace...;%24+building+ETL+pipelines;%24+validating+and+cleaning+data;%24+shipping+KPI+dashboards" alt="Typing animation: building ETL pipelines, validating data, shipping KPI dashboards" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1500&color=10B981&center=true&vCenter=true&width=700&lines=Data+Analytics+%26+Business+Intelligence;Python+%7C+SQL+%7C+PostgreSQL+%7C+Power+BI;ETL+Pipelines+%26+Data+Quality;Turning+Raw+Data+into+Business+Insights" alt="Professional introduction"/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Karthik_Polasi-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/karthik-polasi-70b40a333/)
+[![Email](https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail)](mailto:karthikpolasi1818@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/karthikpolasi1818-cmyk)
 
 </div>
 
-```text
-karthik@data-workstation:~$ neofetch
+---
 
-   ██╗  ██╗      USER ........ Karthik Polasi
-   ██║ ██╔╝      ROLE ........ Data Analyst
-   █████╔╝       FOCUS ....... ETL | Data Validation | KPI Reporting
-   ██╔═██╗       STACK ....... Python | SQL | PostgreSQL | Power BI
-   ██║  ██╗      INTERN ...... Venture Launcher (Data Analyst)
-   ╚═╝  ╚═╝      STATUS ...... Building data-driven systems
-```
+## Professional Profile
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=00FF41&height=2" width="100%" alt="" />
+I am a Data Analyst with hands-on internship experience and a portfolio of business analytics projects focused on transforming raw datasets into reliable, actionable insights.
 
-## `> whoami`
+My work combines Python, SQL, PostgreSQL, automated ETL workflows, business intelligence dashboards, data quality assessment, and predictive analytics.
 
-I turn raw business data into decisions. That means building ETL pipelines, cleaning and validating datasets, and presenting the results as KPI reports and interactive dashboards. As a Data Analyst Intern at Venture Launcher, I automate data extraction, web scraping and processing workflows in Python and SQL.
+I enjoy solving practical business problems through structured analysis, automation, and effective data visualization.
+
+**Open to Data Analyst and Business Intelligence opportunities.**
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-050505?style=for-the-badge&logo=python&logoColor=00FF41" alt="Python" />
-<img src="https://img.shields.io/badge/PostgreSQL-050505?style=for-the-badge&logo=postgresql&logoColor=00FF41" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Pandas-050505?style=for-the-badge&logo=pandas&logoColor=00FF41" alt="Pandas" />
-<img src="https://img.shields.io/badge/Scikit--learn-050505?style=for-the-badge&logo=scikitlearn&logoColor=00FF41" alt="Scikit-learn" />
-<img src="https://img.shields.io/badge/Power_BI-050505?style=for-the-badge&logo=powerbi&logoColor=00FF41" alt="Power BI" />
-<img src="https://img.shields.io/badge/Streamlit-050505?style=for-the-badge&logo=streamlit&logoColor=00FF41" alt="Streamlit" />
+| Sales ETL Records | Featured Projects | Industry Internship |
+|:---:|:---:|:---:|
+| **1M+** | **04** | **01** |
+| Data Processing | Analytics Solutions | Venture Launcher |
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=00FF41&height=2" width="100%" alt="" />
+---
 
-## `> cat skills.conf`
+## Technical Expertise
 
-| Module | Technologies |
-|:--|:--|
-| **`[ PROGRAMMING ]`** | `Python` `SQL` |
-| **`[ DATABASES ]`** | `PostgreSQL` `SQLAlchemy` |
-| **`[ DATA ANALYTICS ]`** | `Pandas` `EDA` `Data Cleaning` `Data Validation` `ETL` `KPI Reporting` `Process Mining (PM4Py)` |
-| **`[ MACHINE LEARNING ]`** | `Scikit-learn` `Feature Engineering` `Predictive Analytics` `Anomaly Detection` |
-| **`[ VISUALIZATION ]`** | `Power BI` `Streamlit` `Plotly` `Excel` |
-| **`[ AUTOMATION ]`** | `Web Scraping` `Beautiful Soup` `Requests` `API-based Data Extraction` |
-| **`[ TOOLS ]`** | `Git` `GitHub` `VS Code` `Jupyter` |
+### Programming & Databases
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=00FF41&height=2" width="100%" alt="" />
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB)
+![SQL](https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-111827?style=for-the-badge&logo=sqlalchemy&logoColor=red)
 
-## `> ls ~/projects`
+### Data Analytics & ETL
+
+![Pandas](https://img.shields.io/badge/Pandas-111827?style=for-the-badge&logo=pandas)
+![ETL](https://img.shields.io/badge/ETL_Pipelines-111827?style=for-the-badge)
+![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-111827?style=for-the-badge)
+![Data Quality](https://img.shields.io/badge/Data_Quality-111827?style=for-the-badge)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-111827?style=for-the-badge)
+![Data Validation](https://img.shields.io/badge/Data_Validation-111827?style=for-the-badge)
+
+### Business Intelligence & Visualization
+
+![Power BI](https://img.shields.io/badge/Power_BI-111827?style=for-the-badge&logo=powerbi&logoColor=F2C811)
+![Excel](https://img.shields.io/badge/Excel-111827?style=for-the-badge&logo=microsoftexcel&logoColor=217346)
+![Streamlit](https://img.shields.io/badge/Streamlit-111827?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+![Plotly](https://img.shields.io/badge/Plotly-111827?style=for-the-badge&logo=plotly)
+![KPI Reporting](https://img.shields.io/badge/KPI_Reporting-111827?style=for-the-badge)
+
+### Advanced Analytics
+
+![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-111827?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![Predictive Analytics](https://img.shields.io/badge/Predictive_Analytics-111827?style=for-the-badge)
+![Anomaly Detection](https://img.shields.io/badge/Anomaly_Detection-111827?style=for-the-badge)
+![Feature Engineering](https://img.shields.io/badge/Feature_Engineering-111827?style=for-the-badge)
+
+### Automation & Developer Tools
+
+![Beautiful Soup](https://img.shields.io/badge/Beautiful_Soup-111827?style=for-the-badge)
+![Requests](https://img.shields.io/badge/Requests-111827?style=for-the-badge)
+![Web Scraping](https://img.shields.io/badge/Web_Scraping-111827?style=for-the-badge)
+![APIs](https://img.shields.io/badge/API_Extraction-111827?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-111827?style=for-the-badge&logo=visualstudiocode)
+![Jupyter](https://img.shields.io/badge/Jupyter-111827?style=for-the-badge&logo=jupyter)
+
+---
+
+## Professional Experience
+
+### Data Analyst Intern | Venture Launcher
+
+**June 2026 - August 2026 | Remote**
+
+- Developed automated Python workflows for data extraction, web scraping, and data processing.
+- Cleaned and validated datasets using Python and SQL.
+- Applied data quality checks to improve dataset reliability before analysis.
+- Performed exploratory data analysis to identify patterns and trends.
+- Developed KPI reports and Power BI dashboards to communicate analytical findings.
+
+**Core competencies:** Data extraction, automation, ETL, SQL, data quality, business intelligence.
+
+---
+
+## Featured Project Portfolio
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**`[01]` End-to-End Sales Analytics Platform**
+### 01. Sales Analytics Platform
 
-`Python` `PostgreSQL` `SQL` `SQLAlchemy` `Power BI`
+![Domain](https://img.shields.io/badge/DOMAIN-SALES_ANALYTICS-047857?style=flat-square)
 
-- ETL pipelines built with Python, SQLAlchemy and PostgreSQL
-- SQL-based KPI dashboards in Power BI for sales performance analysis
+**Business objective**
 
-[![Repo](https://img.shields.io/badge/REPO-OPEN-00FF41?style=flat-square&labelColor=050505)](https://github.com/karthikpolasi1818-cmyk/Sales-Analytics-Dashboard)
+Transform sales transaction data into measurable business performance indicators.
 
-</td>
+**Technical implementation**
 
-</tr>
-<tr>
-<td width="50%" valign="top">
+- Python-based ETL pipelines.
+- PostgreSQL data processing.
+- Processing of 1M+ records.
+- SQL-based KPI calculations.
+- Interactive Power BI dashboards.
 
-**`[02]` Nexus Analytics Studio**
+**Stack**
 
-`Python` `Pandas` `FastAPI` `Next.js` `TypeScript`
+`Python` `SQL` `PostgreSQL` `SQLAlchemy` `Power BI`
 
-- 12 analytics domains with automated dataset profiling and quality analysis
-- Cross-file comparison, AI-assisted insights and executive reporting
-
-[![Repo](https://img.shields.io/badge/REPO-OPEN-00FF41?style=flat-square&labelColor=050505)](https://github.com/karthikpolasi1818-cmyk/nexus-analytics-studio) [![Demo](https://img.shields.io/badge/LIVE_DEMO-00E5FF?style=flat-square&labelColor=050505)](https://nexus-analytics-studio.vercel.app)
+[![Repository](https://img.shields.io/badge/Explore_Project-111827?style=for-the-badge&logo=github)](https://github.com/karthikpolasi1818-cmyk/Sales-Analytics-Dashboard)
 
 </td>
 <td width="50%" valign="top">
 
-**`[03]` EROI: Enterprise Revenue & Operations Intelligence**
+### 02. Nexus Analytics Studio
 
-`Python` `Pandas` `SQL` `PostgreSQL` `Streamlit` `Power BI`
+![Domain](https://img.shields.io/badge/DOMAIN-ADVANCED_ANALYTICS-047857?style=flat-square)
 
-- Automated data ingestion and quality assessment
-- KPI analysis, PostgreSQL warehousing and multi-file business comparison
+**Business objective**
 
-[![Repo](https://img.shields.io/badge/REPO-OPEN-00FF41?style=flat-square&labelColor=050505)](https://github.com/karthikpolasi1818-cmyk/EROI-Enterprise-Intelligence-Platform)
+Automate the analysis of business datasets across multiple domains.
+
+**Technical implementation**
+
+- Automated data processing.
+- Exploratory data analysis.
+- Dataset validation.
+- KPI tracking.
+- Anomaly detection.
+- Predictive analytics.
+
+**Stack**
+
+`Python` `Pandas` `SQL` `Scikit-learn` `Streamlit`
+
+[![Repository](https://img.shields.io/badge/Repository-111827?style=for-the-badge&logo=github)](https://github.com/karthikpolasi1818-cmyk/nexus-analytics-studio)
+
+[![Demo](https://img.shields.io/badge/Live_Demo-047857?style=for-the-badge&logo=vercel)](https://nexus-analytics-studio.vercel.app/)
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-**`[04]` NEXUS AI: Enterprise Intelligence Platform**
+### 03. EROI Enterprise Intelligence
 
-`Python` `Pandas` `Scikit-learn` `Streamlit` `Plotly`
+![Domain](https://img.shields.io/badge/DOMAIN-BUSINESS_INTELLIGENCE-047857?style=flat-square)
 
-- Dataset validation and profiling with missing-value and duplicate detection
-- Anomaly and outlier detection, KPI analysis, and a what-if simulator for price, demand and cost
+**Business objective**
 
-[![Repo](https://img.shields.io/badge/REPO-OPEN-00FF41?style=flat-square&labelColor=050505)](https://github.com/karthikpolasi1818-cmyk/nexus-ai)
+Monitor enterprise revenue, profitability, and operational performance.
+
+**Technical implementation**
+
+- Automated transaction processing.
+- Revenue and profitability analysis.
+- Margin and order-volume KPIs.
+- Business performance reporting.
+- Interactive analytical dashboards.
+
+**Stack**
+
+`Python` `Pandas` `SQL` `Streamlit` `Power BI`
+
+[![Repository](https://img.shields.io/badge/Repository-111827?style=for-the-badge&logo=github)](https://github.com/karthikpolasi1818-cmyk/EROI-Enterprise-Intelligence-Platform)
+
+[![Demo](https://img.shields.io/badge/Live_Demo-047857?style=for-the-badge&logo=vercel)](https://eroi-enterprise-intelligence-platfo.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 04. NEXUS AI
+
+![Domain](https://img.shields.io/badge/DOMAIN-PREDICTIVE_ANALYTICS-047857?style=flat-square)
+
+**Business objective**
+
+Automate analytical workflows and identify meaningful patterns in business data.
+
+**Technical implementation**
+
+- Automated data validation.
+- Business KPI reporting.
+- Anomaly detection.
+- Predictive analytics.
+- Analysis of raw business datasets.
+
+**Stack**
+
+`Python` `Pandas` `SQL` `Scikit-learn` `Streamlit` `Power BI`
+
+[![Repository](https://img.shields.io/badge/Explore_Project-111827?style=for-the-badge&logo=github)](https://github.com/karthikpolasi1818-cmyk/nexus-ai)
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=00FF41&height=2" width="100%" alt="" />
+---
 
-## `> git log --stats`
+## Data Analytics Architecture
+
+```mermaid
+flowchart TD
+    A[Data Sources] --> B[Data Extraction]
+    B --> C[ETL Pipelines]
+    C --> D[Data Cleaning]
+    D --> E[Data Validation]
+    E --> F[PostgreSQL]
+    F --> G[Exploratory Analysis]
+    G --> H[KPI Reporting]
+    G --> I[Predictive Analytics]
+    G --> J[Anomaly Detection]
+    H --> K[Business Intelligence]
+    I --> K
+    J --> K
+    K --> L[Business Decisions]
+
+    classDef primary fill:#064e3b,stroke:#34d399,color:#ffffff;
+    classDef secondary fill:#111827,stroke:#10b981,color:#ffffff;
+
+    class A,B,C,D,E,F secondary;
+    class G,H,I,J,K,L primary;
+```
+
+---
+
+## Business Analytics Capabilities
+
+| Capability | Implementation | Business Value |
+|:---|:---|:---|
+| Data Extraction | Python, APIs, Web Scraping | Collect structured business data |
+| ETL Pipelines | Python, Pandas, SQLAlchemy | Automate data preparation |
+| Data Quality | Cleaning and Validation | Improve analytical reliability |
+| Database Analytics | SQL, PostgreSQL | Analyze structured datasets |
+| Business Intelligence | Power BI, Excel | Monitor business performance |
+| Data Visualization | Streamlit, Plotly | Communicate analytical findings |
+| Predictive Analytics | Scikit-learn | Identify potential future patterns |
+| Anomaly Detection | Statistical and ML techniques | Identify unusual observations |
+
+---
+
+## Project Technology Matrix
+
+| Project | Python | SQL | ETL | BI | ML |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| Sales Analytics | Yes | Yes | Yes | Yes | - |
+| Nexus Analytics Studio | Yes | Yes | Yes | Yes | Yes |
+| EROI | Yes | Yes | Yes | Yes | - |
+| NEXUS AI | Yes | Yes | Yes | Yes | Yes |
+
+---
+
+## GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=karthikpolasi1818-cmyk&show_icons=true&hide_border=true&bg_color=050505&title_color=00FF41&icon_color=00E5FF&text_color=c9d1d9" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karthikpolasi1818-cmyk&layout=compact&hide_border=true&bg_color=050505&title_color=00FF41&text_color=c9d1d9" alt="Most used languages" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=karthikpolasi1818-cmyk&show_icons=true&hide_border=true&bg_color=080F19&title_color=34D399&icon_color=10B981&text_color=CBD5E1" alt="GitHub statistics"/>
 
-<img src="https://streak-stats.demolab.com?user=karthikpolasi1818-cmyk&hide_border=true&background=050505&ring=00FF41&fire=00E5FF&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00E5FF&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak" />
+<img width="48%" src="https://streak-stats.demolab.com?user=karthikpolasi1818-cmyk&hide_border=true&background=080F19&ring=34D399&fire=10B981&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=34D399&sideLabels=CBD5E1&dates=94A3B8" alt="Contribution streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=karthikpolasi1818-cmyk&bg_color=050505&color=00FF41&line=00FF41&point=00E5FF&area=true&hide_border=true" alt="Contribution graph" width="100%" />
+<br/>
 
-<sub>Generated by third-party services. If a card does not load, see the live numbers on the <a href="https://github.com/karthikpolasi1818-cmyk">GitHub profile</a>.</sub>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=karthikpolasi1818-cmyk&bg_color=080F19&color=34D399&line=10B981&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity"/>
+
+<sub>Activity visualizations are generated by external services.</sub>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=00FF41&height=2" width="100%" alt="" />
+---
 
-## `> contact --open`
+## Professional Interests
+
+- Business Intelligence and Decision Support
+- Automated Data Analytics
+- Data Quality and Validation
+- Enterprise KPI Reporting
+- Sales and Revenue Analytics
+- Predictive Analytics
+- Data Visualization
+
+---
+
+## Connect With Me
 
 <div align="center">
 
-<a href="https://linkedin.com/in/karthik-polasi-70b40a333/"><img src="https://img.shields.io/badge/LINKEDIN-050505?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn" /></a>
-<a href="mailto:karthikpolasi1818@gmail.com"><img src="https://img.shields.io/badge/EMAIL-050505?style=for-the-badge&logo=gmail&logoColor=00E5FF" alt="Email" /></a>
-<a href="https://github.com/karthikpolasi1818-cmyk"><img src="https://img.shields.io/badge/GITHUB-050505?style=for-the-badge&logo=github&logoColor=00FF41" alt="GitHub" /></a>
+**Open to Data Analyst and Business Intelligence opportunities.**
 
-```text
-> Open to Data Analyst opportunities.
-> Thanks for stopping by. Let's build something data-driven.
-> _
-```
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/karthik-polasi-70b40a333/)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b2a14,100:050505&height=60&section=footer" width="100%" alt="" />
+[![Email](https://img.shields.io/badge/Email-Get_In_Touch-111827?style=for-the-badge&logo=gmail)](mailto:karthikpolasi1818@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github)](https://github.com/karthikpolasi1818-cmyk)
+
+---
+
+**DATA / ANALYTICS / INTELLIGENCE / IMPACT**
 
 </div>
