@@ -7,8 +7,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1500&color=10B981&center=true&vCenter=true&width=700&lines=Data+Analytics+%26+Business+Intelligence;Python+%7C+SQL+%7C+PostgreSQL+%7C+Power+BI;ETL+Pipelines+%26+Data+Quality;Turning+Raw+Data+into+Business+Insights" alt="Professional introduction"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karthik_Polasi-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/karthik-polasi-70b40a333/)
+[![Portfolio](https://img.shields.io/badge/Personal_Portfolio-047857?style=for-the-badge&logo=vercel&logoColor=white)](https://karthik-portfolio-theta-lovat.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail)](mailto:karthikpolasi1818@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/karthikpolasi1818-cmyk)
 
 </div>
 
@@ -348,10 +348,10 @@ Beyond business analytics, I developed NEXUS ACADEMY to explore the practical ap
 **Open to Data Analyst and Business Intelligence opportunities.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/karthik-polasi-70b40a333/)
+[![Portfolio](https://img.shields.io/badge/Personal_Portfolio-047857?style=for-the-badge&logo=vercel&logoColor=white)](https://karthik-portfolio-theta-lovat.vercel.app/)
 
 [![Email](https://img.shields.io/badge/Email-Get_In_Touch-111827?style=for-the-badge&logo=gmail)](mailto:karthikpolasi1818@gmail.com)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github)](https://github.com/karthikpolasi1818-cmyk)
 
 ---
 
