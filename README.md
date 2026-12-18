@@ -28,7 +28,7 @@ I enjoy solving practical business problems through structured analysis, automat
 
 | Sales ETL Records | Featured Projects | Industry Internship |
 |:---:|:---:|:---:|
-| **1M+** | **04** | **01** |
+| **1M+** | **05** | **01** |
 | Data Processing | Analytics Solutions | Venture Launcher |
 
 </div>
@@ -209,6 +209,43 @@ Automate analytical workflows and identify meaningful patterns in business data.
 
 </td>
 </tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+### 05. NEXUS ACADEMY - AI-Powered Learning Platform
+
+![Domain](https://img.shields.io/badge/DOMAIN-ARTIFICIAL_INTELLIGENCE-047857?style=flat-square)
+![EdTech](https://img.shields.io/badge/EDTECH-LEARNING_INTELLIGENCE-111827?style=flat-square)
+![Deployment](https://img.shields.io/badge/DEPLOYMENT-VERCEL-000000?style=flat-square&logo=vercel)
+
+**Project objective**
+
+An intelligent, multidisciplinary learning platform designed to help students, developers, and professionals progress from absolute beginner to advanced levels through AI-assisted education and practical experience.
+
+**Key capabilities**
+
+- Learning catalog spanning 33 disciplines.
+- AI Professor powered by Gemini AI.
+- Personalized learning paths and course generation.
+- Beginner, intermediate, and advanced learning.
+- Knowledge library and research workspace.
+- Exam preparation and mock tests.
+- Practical experience labs and project-based learning.
+- Student workspace and practice platforms.
+
+**Technology**
+
+`Artificial Intelligence` `Generative AI` `Gemini AI` `EdTech` `Vercel`
+
+**Target users**
+
+Students, engineering graduates, developers, researchers, and lifelong learners.
+
+[![Live Demo](https://img.shields.io/badge/LAUNCH_NEXUS_ACADEMY-047857?style=for-the-badge&logo=vercel&logoColor=white)](https://nexus-academy-ten.vercel.app/)
+
+</td>
+</tr>
 </table>
 
 ---
@@ -263,6 +300,14 @@ flowchart TD
 | Nexus Analytics Studio | Yes | Yes | Yes | Yes | Yes |
 | EROI | Yes | Yes | Yes | Yes | - |
 | NEXUS AI | Yes | Yes | Yes | Yes | Yes |
+
+---
+
+## AI-Powered Learning Innovation
+
+Beyond business analytics, I developed NEXUS ACADEMY to explore the practical application of generative AI in multidisciplinary education, personalized learning, research, and skill development.
+
+[Explore NEXUS ACADEMY](https://nexus-academy-ten.vercel.app/)
 
 ---
 
